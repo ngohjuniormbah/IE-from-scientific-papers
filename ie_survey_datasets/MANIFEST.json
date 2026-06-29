@@ -1,0 +1,163 @@
+{
+  "source_paper": "Nasar, Jaffry & Malik (2018), Information extraction from scientific articles: a survey",
+  "generated_utc": "2026-06-20T16:49:00+00:00",
+  "output_root": "/home/iamadeveloper/Downloads/download_datasets/ie_survey_datasets",
+  "datasets": [
+    {
+      "key": "parscit",
+      "name": "ParsCit training data (contains CORA-Reference + CiteSeer in CRF++ format)",
+      "track": "ME",
+      "method": "git",
+      "url": "https://github.com/knmnyn/ParsCit",
+      "note": "This repo is the cleanest scriptable source of the CORA metadata-extraction set (the tagged 500-reference / header version the survey uses) plus the CiteSeer reference set from Councill et al. (2008). Do NOT confuse the survey's CORA with the famous 2708-node CORA graph dataset - they are different artifacts.",
+      "contact": "",
+      "git_subpath": "crfpp/traindata",
+      "status": "ok",
+      "detail": "cloned to ie_survey_datasets/parscit (data under parscit/crfpp/traindata)"
+    },
+    {
+      "key": "arctic",
+      "name": "ARCTIC - two-layer CRF metadata set (Souza et al. 2014)",
+      "track": "ME",
+      "method": "git",
+      "url": "https://github.com/alansouzati/artic-poc",
+      "note": "100-paper header-metadata corpus referenced in Table 26/33 of the survey.",
+      "contact": "",
+      "git_subpath": "",
+      "status": "ok",
+      "detail": "cloned to ie_survey_datasets/arctic"
+    },
+    {
+      "key": "cora",
+      "name": "CORA Header + Reference (original McCallum distribution)",
+      "track": "ME",
+      "method": "manual",
+      "url": "https://people.cs.umass.edu/~mccallum/data.html",
+      "note": "Original home of CORA-Header (935 records, 15 fields) and CORA-Reference (500 refs, 13 fields). The page is alive but lists several 'CORA' variants - pick the bibliographic/citation version, not the classification graph. If the page is flaky, the ParsCit clone above already gives you CORA in CRF++ form.",
+      "contact": "",
+      "git_subpath": "",
+      "status": "manual",
+      "detail": "open https://people.cs.umass.edu/~mccallum/data.html"
+    },
+    {
+      "key": "umass",
+      "name": "UMass Citation Field Extraction (Anzaroot & McCallum 2013)",
+      "track": "ME",
+      "method": "manual",
+      "url": "https://sites.google.com/a/iesl.cs.umass.edu/home/data/umasscitationfield",
+      "note": "The 2018 paper's URL (iesl.cs.umass.edu/data/data-umasscitationfield) now redirects here. ~1,829 hierarchically-labelled arXiv citation strings. Also bundled inside GROBID's training resources if this host is down.",
+      "contact": "",
+      "git_subpath": "",
+      "status": "manual",
+      "detail": "open https://sites.google.com/a/iesl.cs.umass.edu/home/data/umasscitationfield"
+    },
+    {
+      "key": "fluxcim",
+      "name": "FLUX-CiM (CS / Health Sci / Social Sci citation sets, Cortez et al. 2007/2009)",
+      "track": "ME",
+      "method": "request",
+      "url": "https://homepages.dcc.ufmg.br/~mirella/",
+      "note": "Never released as a stable public download. CS=300 refs, HS=2000 refs, SS set. Treat as best-effort: email the authors or substitute CORA/UMass for the ME demo.",
+      "contact": "Cortez / Goncalves et al. (UFMG / UFAM) - request via the authors' lab pages",
+      "git_subpath": "",
+      "status": "manual",
+      "detail": "open https://homepages.dcc.ufmg.br/~mirella/ | contact: Cortez / Goncalves et al. (UFMG / UFAM) - request via the authors' lab pages"
+    },
+    {
+      "key": "sonal_gupta",
+      "name": "Sonal-Gupta FTD dataset (focus / technique / domain, 462-475 ACL abstracts)",
+      "track": "KIE",
+      "method": "http",
+      "url": "https://nlp.stanford.edu/pubs/FTDDataset_v1.txt",
+      "note": "Single annotated text file. Table 44 entry. Stanford NLP host is live.",
+      "contact": "",
+      "git_subpath": "",
+      "status": "ok",
+      "detail": "saved 732,499 bytes to ie_survey_datasets/sonal_gupta/FTDDataset_v1.txt"
+    },
+    {
+      "key": "acl_rd_tec_1",
+      "name": "ACL-RD-TEC 1.0 (terminology, computational linguistics)",
+      "track": "KIE",
+      "method": "git",
+      "url": "https://github.com/languagerecipes/the-acl-rd-tec",
+      "note": "Table 44 link. Older v1 corpus of annotated CL terms.",
+      "contact": "",
+      "git_subpath": "",
+      "status": "ok",
+      "detail": "cloned to ie_survey_datasets/acl_rd_tec_1"
+    },
+    {
+      "key": "acl_rd_tec_2",
+      "name": "ACL-RD-TEC 2.0 (QasemiZadeh & Schumann 2016, 300 annotated abstracts)",
+      "track": "KIE",
+      "method": "git",
+      "url": "https://github.com/languagerecipes/acl-rd-tec-2.0",
+      "note": "The version the survey's ACL-RD-TEC entity table (Table 36) is built on. Grab both v1 and v2.",
+      "contact": "",
+      "git_subpath": "",
+      "status": "ok",
+      "detail": "cloned to ie_survey_datasets/acl_rd_tec_2"
+    },
+    {
+      "key": "scienceie",
+      "name": "ScienceIE / SemEval-2017 Task 10 (500 passages: Task/Process/Material)",
+      "track": "KIE",
+      "method": "git",
+      "url": "https://github.com/UKPLab/semeval2017-scienceie",
+      "note": "Repo holds the eval scripts + references. The raw brat-format train/dev/test zips live on https://scienceie.github.io/resources.html - this script prints that link so you can drop the zips into the cloned data/ folder.",
+      "contact": "",
+      "git_subpath": "",
+      "status": "ok",
+      "detail": "cloned to ie_survey_datasets/scienceie"
+    },
+    {
+      "key": "ranis",
+      "name": "Typed Entity & Relation Recognition - RANIS (Tateisi et al. 2016, EN 400 abstracts)",
+      "track": "KIE",
+      "method": "git",
+      "url": "https://github.com/mynlp/ranis",
+      "note": "Table 44 'Typed Entity Recognition'. English data under EN/data (250 ACL + 150 SemEval-2010).",
+      "contact": "",
+      "git_subpath": "EN/data",
+      "status": "ok",
+      "detail": "cloned to ie_survey_datasets/ranis (data under ranis/EN/data)"
+    },
+    {
+      "key": "dr_inventor",
+      "name": "Dr. Inventor corpus (41 computer-graphics papers, sentence-level CoreSC-style)",
+      "track": "KIE",
+      "method": "request",
+      "url": "http://sempub.taln.upf.edu/dricorpus",
+      "note": "Table 44 marks this 'on demand'. Fill the request form on the TALN-UPF page.",
+      "contact": "TALN-UPF - on-demand download form on the dricorpus page",
+      "git_subpath": "",
+      "status": "manual",
+      "detail": "open http://sempub.taln.upf.edu/dricorpus | contact: TALN-UPF - on-demand download form on the dricorpus page"
+    },
+    {
+      "key": "art_corpus",
+      "name": "ART / CoreSC corpus (SAPIENTA, 225-265 chemistry+biochem papers)",
+      "track": "KIE",
+      "method": "request",
+      "url": "https://research.aber.ac.uk/en/datasets/the-art-corpus/",
+      "note": "Table 44 'ART project'. The Aberystwyth/SAPIENTA download moved behind an email request; you must contact the maintainer to receive the tarball.",
+      "contact": "Maria Liakata - m.liakata@warwick.ac.uk (all 265 papers on request)",
+      "git_subpath": "",
+      "status": "manual",
+      "detail": "open https://research.aber.ac.uk/en/datasets/the-art-corpus/ | contact: Maria Liakata - m.liakata@warwick.ac.uk (all 265 papers on request)"
+    },
+    {
+      "key": "mazea",
+      "name": "MAZEA - Multi-label Argumentative Zoning, English Abstracts (Dayrell et al. 2012)",
+      "track": "KIE",
+      "method": "manual",
+      "url": "http://www.nilc.icmc.usp.br/mazea-web/",
+      "note": "645 PE + 690 LH abstracts, multi-label sentence scheme (Table 35). Hosted as a web tool at NILC-USP; check the site for the corpus link or contact NILC if the page is down.",
+      "contact": "",
+      "git_subpath": "",
+      "status": "manual",
+      "detail": "open http://www.nilc.icmc.usp.br/mazea-web/"
+    }
+  ]
+}
